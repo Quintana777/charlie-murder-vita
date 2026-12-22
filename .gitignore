@@ -1,0 +1,10 @@
+bin/
+obj/
+*.user
+out/
+juego_local/
+tools/GamePatch/bin/
+tools/GamePatch/obj/
+build/__pycache__/
+tools/SteamStub/bin/
+tools/SteamStub/obj/
