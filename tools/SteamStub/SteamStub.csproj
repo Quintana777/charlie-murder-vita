@@ -8,8 +8,10 @@
     <ImplicitUsings>disable</ImplicitUsings>
     <GenerateDocumentationFile>false</GenerateDocumentationFile>
     <Deterministic>true</Deterministic>
-    <!-- the version FNA.Steamworks.dll was built against -->
-    <AssemblyVersion>9.0.0.0</AssemblyVersion>
-    <FileVersion>9.0.0.0</FileVersion>
+    <!-- Mono refuses a reference whose wanted version is higher than the one found (assembly.c,
+         mono_assembly_check_name_match): this must be >= every FNA.Steamworks.dll's reference.
+         Steam build 8270183 (2022) wants 9.0.0.0, build 27638502 (2026-12) wants 2025.165.0.0. -->
+    <AssemblyVersion>2025.165.0.0</AssemblyVersion>
+    <FileVersion>2025.165.0.0</FileVersion>
   </PropertyGroup>
 </Project>
